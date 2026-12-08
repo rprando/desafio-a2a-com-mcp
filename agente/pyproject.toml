@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools==80.9.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agente-central-de-salas"
+version = "1.0.0"
+description = "Agente A2A v1.0 (servidor externo) + Host MCP v2 (cliente interno) com ponte MRTR <-> Task"
+requires-python = ">=3.10"
+dependencies = [
+    "httpx2==2.18.1",
+    "pydantic==2.14.4",
+    "starlette==1.10.0",
+    "uvicorn==0.56.0",
+]
+
+[tool.setuptools]
+py-modules = ["mcp_host", "ponte", "server"]
